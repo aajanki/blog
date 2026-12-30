@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Blogin lähdekoodit on siirretty osoitteeseen https://codeberg.org/aajanki/blog
+
 # Bittien takana -blogin lähdekoodit
 
 Lue blogia osoitteessa [bittientakana.blog](https://bittientakana.blog)
